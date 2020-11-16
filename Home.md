@@ -1,0 +1,1 @@
+Welcome to the MapKitReference built with [Huawei Map Kit](https://developer.huawei.com/consumer/en/hms/huawei-MapKit/), [Huawei Location Kit](https://developer.huawei.com/consumer/en/hms/huawei-locationkit/), and [Huawei Site Kit](https://developer.huawei.com/consumer/en/hms/huawei-sitekit/)!
